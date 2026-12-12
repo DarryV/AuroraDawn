@@ -93,3 +93,10 @@ document.querySelector(".nav__logo").addEventListener("click", e => {
     history.replaceState(null, "", location.pathname);
   }
 });
+
+// ---------- header background wall (built here so the repeated name isn't in the page text) ----------
+const wall = document.querySelector(".hero__wall");
+if (wall) {
+  const row = '<div class="hero__wall-row">' + "<span>Aurora Dawn</span>".repeat(6) + "</div>";
+  wall.innerHTML = row.repeat(16);
+}
