@@ -5,21 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aurora Dawn — Metalcore from Southampton</title>
   <meta name="description" content="Aurora Dawn are a metalcore band from Southampton, England. Tour dates, music, merch and booking." />
+  <link rel="canonical" href="https://auroradawn.co.uk/" />
+  <meta name="theme-color" content="#07070a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://auroradawn.co.uk/" />
+  <meta property="og:site_name" content="Aurora Dawn" />
   <meta property="og:title" content="Aurora Dawn — Metalcore from Southampton" />
-  <meta property="og:description" content="Heavy riffs and big choruses from the south coast." />
+  <meta property="og:description" content="2000s-inspired metalcore from the South Coast. New single “Final Warning” out now." />
+  <meta property="og:image" content="https://auroradawn.co.uk/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Aurora Dawn logo — Metalcore, Southampton UK" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://auroradawn.co.uk/assets/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "Aurora Dawn",
+    "url": "https://auroradawn.co.uk/",
+    "logo": "https://auroradawn.co.uk/assets/apple-touch-icon.png",
+    "image": "https://auroradawn.co.uk/assets/og-image.jpg",
+    "genre": "Metalcore",
+    "foundingLocation": { "@type": "Place", "name": "Southampton, England" },
+    "email": "auroradawnuk@gmail.com",
+    "sameAs": [
+      "https://open.spotify.com/artist/4I6RvodlpPJhFAJ3Snblh6",
+      "https://music.apple.com/gb/album/aurora-dawn-ep/6817223475",
+      "https://www.youtube.com/channel/UComJYP5BKx4A-ftaD-sP-nw",
+      "https://www.instagram.com/auroradawnuk/",
+      "https://www.tiktok.com/@auroradawnuk",
+      "https://www.facebook.com/profile.php?id=61592223886259"
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="nav">
     <a href="/" class="nav__logo" aria-label="Aurora Dawn home"><img src="assets/logo.svg" alt="Aurora Dawn" /></a>
-    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
     </button>
-    <nav class="nav__links">
+    <nav class="nav__links" id="nav-links" aria-label="Main">
       <a href="#music">Music</a>
       <a href="#shows">Shows</a>
       <a href="#about">About</a>
@@ -57,15 +90,15 @@
         <div class="release__info">
           <p class="eyebrow">New single</p>
           <h2 class="section__title">“Final Warning”</h2>
-          <p class="muted">Out now on all streaming platforms. 2000's Inspired Metalcore from the South Coast. Produced by <a class="credit-link" href="https://www.instagram.com/freewill.productions/" target="_blank" rel="noopener">Freewill.productions</a>.</p>
+          <p class="muted">Out now on all streaming platforms. 2000s-inspired metalcore from the South Coast. Produced by <a class="credit-link" href="https://www.instagram.com/freewill.productions/" target="_blank" rel="noopener">Freewill.productions</a>.</p>
           <div class="platforms">
-            <a href="https://open.spotify.com/artist/4I6RvodlpPJhFAJ3Snblh6" class="platform" target="_blank" rel="noopener">Spotify</a>
-            <a href="https://music.apple.com/gb/album/aurora-dawn-ep/6817223475" class="platform" target="_blank" rel="noopener">Apple Music</a>
-            <a href="https://www.youtube.com/channel/UComJYP5BKx4A-ftaD-sP-nw" class="platform" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://open.spotify.com/artist/4I6RvodlpPJhFAJ3Snblh6" class="platform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M6.4 9.3c3.8-1.2 7.9-.9 11.3 1M7.1 12.7c3.1-.9 6.4-.6 9.1.9M7.8 15.9c2.4-.6 4.9-.4 7 .7" fill="none" stroke="#07070a" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a>
+            <a href="https://music.apple.com/gb/album/aurora-dawn-ep/6817223475" class="platform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3v12.2a2.8 2.8 0 1 1-2-2.7V7.4l-8 1.8v8a2.8 2.8 0 1 1-2-2.7V5.2z" fill="currentColor"/></svg>Apple Music</a>
+            <a href="https://www.youtube.com/channel/UComJYP5BKx4A-ftaD-sP-nw" class="platform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="4" fill="currentColor"/><path d="M10 9v6l5.2-3z" fill="#07070a"/></svg>YouTube</a>
           </div>
           <iframe class="spotify-embed" title="Aurora Dawn on Spotify"
             src="https://open.spotify.com/embed/artist/4I6RvodlpPJhFAJ3Snblh6?utm_source=generator&amp;theme=0"
-            height="352" frameborder="0" allowfullscreen
+            height="152" frameborder="0" allowfullscreen
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
             loading="lazy"></iframe>
         </div>
@@ -78,7 +111,13 @@
         <p class="eyebrow">Live</p>
         <h2 class="section__title">Shows coming soon</h2>
         <ul class="shows" id="show-list"><!-- filled by script.js --></ul>
-        <p class="muted shows__empty" hidden>New dates will be announced here and on our socials. Follow us to hear first.</p>
+        <div class="shows__empty" hidden>
+          <p class="muted">New dates will be announced here and on our socials. Follow us to hear first.</p>
+          <div class="shows__cta">
+            <a href="https://www.instagram.com/auroradawnuk/" class="btn btn--primary" target="_blank" rel="noopener">Follow on Instagram</a>
+            <a href="#contact" class="btn btn--ghost">Book us</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -142,11 +181,11 @@
 
   <footer class="footer">
     <div class="socials">
-      <a href="https://www.instagram.com/auroradawnuk/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.tiktok.com/@auroradawnuk" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.facebook.com/profile.php?id=61592223886259" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.youtube.com/channel/UComJYP5BKx4A-ftaD-sP-nw" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://open.spotify.com/artist/4I6RvodlpPJhFAJ3Snblh6" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://www.instagram.com/auroradawnuk/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+      <a href="https://www.tiktok.com/@auroradawnuk" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.8 3.8 4.2 4v3c-1.5 0-2.9-.4-4.1-1.2v6.4a5.6 5.6 0 1 1-5.6-5.6l.9.1v3.1a2.6 2.6 0 1 0 1.7 2.4V3z" fill="currentColor"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61592223886259" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.1h2.4l.4-2.9h-2.8V9.3c0-.8.3-1.4 1.4-1.4h1.5V5.3c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V11H8.2v2.9h2.4V21z" fill="currentColor"/></svg></a>
+      <a href="https://www.youtube.com/channel/UComJYP5BKx4A-ftaD-sP-nw" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="4" fill="currentColor"/><path d="M10 9v6l5.2-3z" fill="#07070a"/></svg></a>
+      <a href="https://open.spotify.com/artist/4I6RvodlpPJhFAJ3Snblh6" target="_blank" rel="noopener" aria-label="Spotify" title="Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M6.4 9.3c3.8-1.2 7.9-.9 11.3 1M7.1 12.7c3.1-.9 6.4-.6 9.1.9M7.8 15.9c2.4-.6 4.9-.4 7 .7" fill="none" stroke="#07070a" stroke-width="1.7" stroke-linecap="round"/></svg></a>
     </div>
     <p class="muted">© <span id="year"></span> Aurora Dawn · Southampton, England</p>
   </footer>

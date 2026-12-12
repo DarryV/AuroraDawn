@@ -48,18 +48,30 @@ const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 40);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
-toggle.addEventListener("click", () => {
-  const open = nav.classList.toggle("is-open");
+const setMenu = open => {
+  nav.classList.toggle("is-open", open);
   toggle.setAttribute("aria-expanded", open);
+  toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   document.body.style.overflow = open ? "hidden" : "";
+};
+toggle.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
+document.querySelectorAll(".nav__links a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && nav.classList.contains("is-open")) { setMenu(false); toggle.focus(); }
 });
-document.querySelectorAll(".nav__links a").forEach(a =>
-  a.addEventListener("click", () => {
-    nav.classList.remove("is-open");
-    toggle.setAttribute("aria-expanded", false);
-    document.body.style.overflow = "";
-  })
-);
+
+// ---------- highlight the nav link for the section on screen ----------
+const navLinks = [...document.querySelectorAll(".nav__links a")];
+const sectionObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    navLinks.forEach(a => a.classList.toggle("is-active", a.getAttribute("href") === "#" + e.target.id));
+  });
+}, { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("main section[id]").forEach(s => sectionObserver.observe(s));
+window.addEventListener("scroll", () => {
+  if (window.scrollY < 200) navLinks.forEach(a => a.classList.remove("is-active"));
+}, { passive: true });
 
 // ---------- reveal on scroll ----------
 document.querySelectorAll(".section .container > *, .member, .merch__item")
