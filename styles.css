@@ -148,6 +148,7 @@ img { max-width: 100%; display: block; }
   transition: border-color .2s, color .2s;
 }
 .platform:hover { border-color: var(--dawn-1); color: var(--dawn-1); }
+.spotify-embed { width: 100%; border: 0; border-radius: 12px; display: block; }
 .embed-placeholder {
   height: 152px; display: grid; place-items: center;
   border: 1px dashed var(--line); color: var(--muted); font-size: .9rem;
