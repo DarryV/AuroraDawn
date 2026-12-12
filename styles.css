@@ -8,7 +8,7 @@
   --dawn-2: #c084fc;   /* light purple */
   --aurora-1: #2de2a6; /* aurora green */
   --aurora-2: #7b5cff; /* aurora violet */
-  --display: "Grenze Gotisch", "UnifrakturCook", serif;
+  --display: "UnifrakturCook", "Grenze Gotisch", serif;
   --body: "Inter", system-ui, sans-serif;
 }
 
