@@ -229,6 +229,15 @@ img { max-width: 100%; display: block; }
 }
 .member:hover .member__photo { border-color: var(--dawn-2); box-shadow: 0 0 30px rgba(147,51,234,.35); }
 .member:hover .member__photo img { transform: scale(1.04); }
+.member__photo--link { display: block; }
+.member__ig {
+  position: absolute; right: .6rem; bottom: .6rem; z-index: 2;
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(7,7,10,.7); border: 1px solid rgba(255,255,255,.25); color: #fff;
+  transition: background .2s, border-color .2s;
+}
+.member__ig svg { width: 18px; height: 18px; }
+.member__photo--link:hover .member__ig { background: var(--dawn-1); border-color: var(--dawn-2); }
 .member h3 { font-family: var(--display); font-size: 1.9rem; font-weight: 400; line-height: 1.05; text-transform: uppercase; letter-spacing: .02em; text-shadow: 0 0 14px rgba(168,85,247,.5); }
 .member p { color: var(--muted); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
 
