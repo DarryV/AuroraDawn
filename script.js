@@ -83,14 +83,6 @@ const io = new IntersectionObserver(entries => {
 }, { threshold: 0.15 });
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
-// ---------- mailing list (placeholder: hook up Mailchimp, Buttondown etc.) ----------
-document.querySelector(".signup").addEventListener("submit", e => {
-  const input = e.target.querySelector("input");
-  if (!input.value) return;
-  e.target.querySelector(".signup__msg").textContent = "You're on the list. See you in the pit.";
-  input.value = "";
-});
-
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // ---------- logo: back to home (smooth scroll to top when already on the home page) ----------
