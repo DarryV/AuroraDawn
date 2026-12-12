@@ -199,6 +199,8 @@ img { max-width: 100%; display: block; }
   background-size: cover; background-position: center;
 }
 .member:hover .member__photo { filter: none; border-color: var(--dawn-1); }
+.member__photo { overflow: hidden; }
+.member__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
 .member h3 { font-family: var(--display); font-size: 1.4rem; text-transform: uppercase; font-weight: 400; }
 .member p { color: var(--muted); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
 
