@@ -83,3 +83,12 @@ document.querySelector(".signup").addEventListener("submit", e => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// ---------- logo: back to home (smooth scroll to top when already on the home page) ----------
+document.querySelector(".nav__logo").addEventListener("click", e => {
+  if (location.pathname === "/" || location.pathname.endsWith("/index.html")) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    history.replaceState(null, "", location.pathname);
+  }
+});
