@@ -218,7 +218,18 @@ img { max-width: 100%; display: block; }
 .merch__all { margin-top: 2.5rem; }
 
 /* ---------- CONTACT ---------- */
-.contact > div { max-width: 720px; }
+.contact { text-align: center; }
+.contact > div { max-width: 720px; margin: 0 auto; }
+.handles { list-style: none; margin: 2.5rem auto 0; max-width: 360px; border-top: 1px solid var(--line); text-align: left; }
+.handles li { border-bottom: 1px solid var(--line); }
+.handles a {
+  display: flex; align-items: center; gap: .9rem; min-height: 52px; padding: .5rem .25rem;
+  transition: color .2s, padding .2s;
+}
+.handles a:hover { color: var(--dawn-2); padding-left: .6rem; }
+.handles svg { width: 20px; height: 20px; flex: none; }
+.handles__site { font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); width: 6.5rem; }
+.handles__name { font-weight: 700; }
 .contact__email {
   display: inline-block; margin-top: 1.5rem;
   font-size: clamp(1rem, 2.2vw, 1.4rem); font-weight: 700;
