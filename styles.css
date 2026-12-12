@@ -146,6 +146,8 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 30px 80px rgba(147,51,234,.2);
 }
 .release__art span { font-family: var(--display); font-size: 6rem; opacity: .85; }
+.credit-link { color: var(--dawn-2); border-bottom: 1px solid currentColor; transition: color .2s; }
+.credit-link:hover { color: var(--text); }
 .platforms { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.75rem 0; }
 .platform {
   padding: .55rem 1rem; border: 1px solid var(--line);
