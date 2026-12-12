@@ -15,8 +15,9 @@ const upcoming = shows
   .filter(s => new Date(s.date) >= today)
   .sort((a, b) => new Date(a.date) - new Date(b.date));
 
-if (upcoming.length === 0) {
-  document.querySelector(".shows__empty").hidden = false;
+if (upcoming.length > 0) {
+  document.getElementById("shows-title").textContent = "Upcoming shows";
+  document.getElementById("shows-note").textContent = "Merch coming soon. Follow us to hear first.";
 }
 
 upcoming.forEach(s => {
@@ -100,3 +101,31 @@ if (wall) {
   const row = '<div class="hero__wall-row">' + "<span>Aurora Dawn</span>".repeat(6) + "</div>";
   wall.innerHTML = row.repeat(16);
 }
+
+// ---------- YouTube: load the player only when someone presses play ----------
+document.querySelectorAll(".yt-facade").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?rel=0&autoplay=1`;
+    f.title = "Aurora Dawn - Final Warning (Official Lyric Video)";
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.allowFullscreen = true;
+    btn.replaceWith(f);
+  });
+});
+
+// ---------- copy email ----------
+document.querySelectorAll(".copy-email").forEach(btn => {
+  const status = document.querySelector(".copy-email__status");
+  btn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(btn.dataset.email);
+      btn.textContent = "Copied!";
+      status.textContent = "Email address copied";
+    } catch {
+      status.textContent = btn.dataset.email;
+    }
+    setTimeout(() => { btn.textContent = "Copy email"; status.textContent = ""; }, 2500);
+  });
+});

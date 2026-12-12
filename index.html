@@ -116,7 +116,7 @@
     }
   }
   </script>
-  <link rel="stylesheet" href="styles.css?v=202612122344" />
+  <link rel="stylesheet" href="styles.css?v=202612122351" />
 </head>
 <body>
   <header class="nav">
@@ -128,7 +128,6 @@
       <a href="#music">Music</a>
       <a href="#shows">Shows</a>
       <a href="#about">About</a>
-      <a href="#merch">Merch</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -155,10 +154,10 @@
     <section class="section" id="music">
       <div class="container release">
         <div class="release__video">
-          <iframe src="https://www.youtube-nocookie.com/embed/fQHUFOy-QLk?rel=0"
-            title="Aurora Dawn - Final Warning (Official Lyric Video)" frameborder="0" loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <button class="yt-facade" type="button" data-id="fQHUFOy-QLk" aria-label="Play Final Warning (lyric video) on YouTube">
+            <img src="https://i.ytimg.com/vi/fQHUFOy-QLk/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720" />
+            <span class="yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          </button>
         </div>
         <div class="release__info">
           <p class="eyebrow">New single</p>
@@ -178,19 +177,21 @@
       </div>
     </section>
 
-    <!-- SHOWS -->
-    <section class="section section--dark" id="shows">
+    <!-- SHOWS & MERCH -->
+    <section class="section section--dark section--strip" id="shows">
       <div class="container">
-        <p class="eyebrow">Live</p>
-        <h2 class="section__title">Shows coming soon</h2>
-        <ul class="shows" id="show-list"><!-- filled by script.js --></ul>
-        <div class="shows__empty" hidden>
-          <p class="muted">New dates will be announced here and on our socials. Follow us to hear first.</p>
+        <div class="strip">
+          <div>
+            <p class="eyebrow">Live &amp; merch</p>
+            <h2 class="section__title strip__title" id="shows-title">Shows &amp; merch coming soon</h2>
+            <p class="muted" id="shows-note">New dates and merch will be announced here and on our socials first.</p>
+          </div>
           <div class="shows__cta">
             <a href="https://linktr.ee/auroradawnuk" class="btn btn--primary" target="_blank" rel="noopener">Follow us on socials</a>
             <a href="#contact" class="btn btn--ghost">Book us</a>
           </div>
         </div>
+        <ul class="shows" id="show-list"><!-- filled by script.js --></ul>
       </div>
     </section>
 
@@ -215,14 +216,6 @@
       </div>
     </section>
 
-    <!-- MERCH -->
-    <section class="section section--dark" id="merch">
-      <div class="container">
-        <p class="eyebrow">Support the band</p>
-        <h2 class="section__title">Merch coming soon</h2>
-      </div>
-    </section>
-
     <!-- CONTACT -->
     <section class="section" id="contact">
       <div class="container contact">
@@ -230,7 +223,11 @@
           <p class="eyebrow">Get in touch</p>
           <h2 class="section__title">Booking &amp; press</h2>
           <p class="muted">Promoters, press and management: drop us a line.</p>
-          <a class="contact__email" href="mailto:auroradawnuk@gmail.com">auroradawnuk@gmail.com</a>
+          <div class="contact__email-row">
+            <a class="contact__email" href="mailto:auroradawnuk@gmail.com">auroradawnuk@gmail.com</a>
+            <button class="copy-email" type="button" data-email="auroradawnuk@gmail.com">Copy email</button>
+          </div>
+          <p class="copy-email__status" role="status" aria-live="polite"></p>
           <ul class="handles" aria-label="Aurora Dawn on social media">
             <li><a href="https://www.instagram.com/auroradawnuk/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span class="handles__site">Instagram</span><span class="handles__name">@auroradawnuk</span></a></li>
             <li><a href="https://www.tiktok.com/@auroradawnuk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.8 3.8 4.2 4v3c-1.5 0-2.9-.4-4.1-1.2v6.4a5.6 5.6 0 1 1-5.6-5.6l.9.1v3.1a2.6 2.6 0 1 0 1.7 2.4V3z" fill="currentColor"/></svg><span class="handles__site">TikTok</span><span class="handles__name">@auroradawnuk</span></a></li>
@@ -255,6 +252,6 @@
     <p class="muted">© <span id="year"></span> Aurora Dawn · Southampton, England</p>
   </footer>
 
-  <script src="script.js?v=202612122344"></script>
+  <script src="script.js?v=202612122351"></script>
 </body>
 </html>
