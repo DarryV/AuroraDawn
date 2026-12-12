@@ -74,7 +74,7 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 
 // ---------- reveal on scroll ----------
-document.querySelectorAll(".section .container > *, .member, .merch__item")
+document.querySelectorAll(".section .container > *, .member")
   .forEach(el => el.classList.add("reveal"));
 const io = new IntersectionObserver(entries => {
   entries.forEach(e => {

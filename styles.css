@@ -204,19 +204,6 @@ img { max-width: 100%; display: block; }
 .member h3 { font-family: var(--display); font-size: 1.4rem; text-transform: uppercase; font-weight: 400; }
 .member p { color: var(--muted); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
 
-/* ---------- MERCH ---------- */
-.merch { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.merch__img {
-  aspect-ratio: 1; display: grid; place-items: center; margin-bottom: 1rem;
-  background: var(--bg); border: 1px solid var(--line);
-  font-family: var(--display); font-size: 2.5rem; color: #2a2a35;
-  transition: border-color .3s, color .3s;
-}
-.merch__item:hover .merch__img { border-color: var(--dawn-2); color: var(--dawn-2); }
-.merch__item h3 { font-weight: 700; }
-.merch__item p { color: var(--dawn-2); }
-.merch__all { margin-top: 2.5rem; }
-
 /* ---------- CONTACT ---------- */
 .contact { text-align: center; }
 .contact > div { max-width: 720px; margin: 0 auto; }
@@ -267,7 +254,6 @@ img { max-width: 100%; display: block; }
 
   .release, .about { grid-template-columns: 1fr; gap: 2.5rem; }
   .members { grid-template-columns: repeat(2, 1fr); }
-  .merch { grid-template-columns: 1fr; }
   .show { grid-template-columns: 80px 1fr; }
   .show__ticket { grid-column: 2; justify-self: start; }
   .section { padding: 5rem 0; }
