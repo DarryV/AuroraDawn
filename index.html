@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Dawn — Metalcore from Southampton</title>
+  <meta name="description" content="Aurora Dawn are a metalcore band from Southampton, England. Tour dates, music, merch and booking." />
+  <meta property="og:title" content="Aurora Dawn — Metalcore from Southampton" />
+  <meta property="og:description" content="Heavy riffs and big choruses from the south coast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <a href="#top" class="nav__logo"><img src="assets/logo.svg" alt="Aurora Dawn" /></a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__links">
+      <a href="#music">Music</a>
+      <a href="#shows">Shows</a>
+      <a href="#about">About</a>
+      <a href="#merch">Merch</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__aurora" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Metalcore · Southampton, UK</p>
+        <h1 class="hero__title"><img src="assets/logo.svg" alt="Aurora Dawn" class="hero__logo" /></h1>
+        <p class="hero__tagline">Breakdowns from the south coast.</p>
+        <div class="hero__cta">
+          <a href="#music" class="btn btn--primary">Listen now</a>
+          <a href="#shows" class="btn btn--ghost">Tour dates</a>
+        </div>
+      </div>
+      <a href="#music" class="hero__scroll" aria-label="Scroll down">↓</a>
+    </section>
+
+    <!-- LATEST RELEASE -->
+    <section class="section" id="music">
+      <div class="container release">
+        <div class="release__art" aria-label="Cover art placeholder">
+          <span>AD</span>
+        </div>
+        <div class="release__info">
+          <p class="eyebrow">New single</p>
+          <h2 class="section__title">“Song Title Here”</h2>
+          <p class="muted">Out now everywhere. Swap this text for a line or two about your latest release: who produced it, what it's about, why it hits.</p>
+          <div class="platforms">
+            <a href="#" class="platform">Spotify</a>
+            <a href="#" class="platform">Apple Music</a>
+            <a href="#" class="platform">YouTube</a>
+            <a href="#" class="platform">Bandcamp</a>
+          </div>
+          <!-- Replace with your Spotify embed: Spotify > Share > Embed track -->
+          <div class="embed-placeholder">Spotify / YouTube embed goes here</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWS -->
+    <section class="section section--dark" id="shows">
+      <div class="container">
+        <p class="eyebrow">Live</p>
+        <h2 class="section__title">Upcoming shows</h2>
+        <ul class="shows" id="show-list"><!-- filled by script.js --></ul>
+        <p class="muted shows__empty" hidden>No shows announced right now. Follow us to hear first.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">The band</p>
+          <h2 class="section__title">Born in<br />Southampton</h2>
+        </div>
+        <div class="about__text">
+          <p>Aurora Dawn are a five-piece metalcore band from Southampton, England. Write your story here: how you met, who you sound like, the shows you've played and where you're heading.</p>
+          <p class="muted">Fans of: Architects, Bring Me The Horizon, While She Sleeps, Parkway Drive.</p>
+        </div>
+      </div>
+      <div class="container members">
+        <article class="member"><div class="member__photo"></div><h3>Name</h3><p>Vocals</p></article>
+        <article class="member"><div class="member__photo"></div><h3>Name</h3><p>Guitar</p></article>
+        <article class="member"><div class="member__photo"></div><h3>Name</h3><p>Guitar</p></article>
+        <article class="member"><div class="member__photo"></div><h3>Name</h3><p>Bass</p></article>
+        <article class="member"><div class="member__photo"></div><h3>Name</h3><p>Drums</p></article>
+      </div>
+    </section>
+
+    <!-- MERCH -->
+    <section class="section section--dark" id="merch">
+      <div class="container">
+        <p class="eyebrow">Support the band</p>
+        <h2 class="section__title">Merch</h2>
+        <div class="merch">
+          <a href="#" class="merch__item"><div class="merch__img">TEE</div><h3>Logo Tee</h3><p>£20</p></a>
+          <a href="#" class="merch__item"><div class="merch__img">HOOD</div><h3>Aurora Hoodie</h3><p>£38</p></a>
+          <a href="#" class="merch__item"><div class="merch__img">CD</div><h3>Debut EP</h3><p>£8</p></a>
+        </div>
+        <a href="#" class="btn btn--ghost merch__all">Visit the store</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2 class="section__title">Booking &amp; press</h2>
+          <p class="muted">Promoters, press and management: drop us a line.</p>
+          <a class="contact__email" href="mailto:booking@auroradawnband.co.uk">booking@auroradawnband.co.uk</a>
+        </div>
+        <form class="signup" onsubmit="return false;">
+          <h3>Join the mailing list</h3>
+          <p class="muted">New music and show announcements, nothing else.</p>
+          <div class="signup__row">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" placeholder="you@example.com" required />
+            <button class="btn btn--primary" type="submit">Sign up</button>
+          </div>
+          <p class="signup__msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">Facebook</a>
+      <a href="#">YouTube</a>
+      <a href="#">Spotify</a>
+    </div>
+    <p class="muted">© <span id="year"></span> Aurora Dawn · Southampton, England</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
