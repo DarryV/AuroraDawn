@@ -8,7 +8,7 @@
   --dawn-2: #c084fc;   /* light purple */
   --aurora-1: #2de2a6; /* aurora green */
   --aurora-2: #7b5cff; /* aurora violet */
-  --display: "Anton", Impact, sans-serif;
+  --display: "Grenze Gotisch", "UnifrakturCook", serif;
   --body: "Inter", system-ui, sans-serif;
 }
 
@@ -129,9 +129,9 @@ img { max-width: 100%; display: block; }
 .section { padding: 7rem 0; }
 .section--dark { background: var(--bg-2); border-block: 1px solid var(--line); }
 .section__title {
-  font-family: var(--display);
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  text-transform: uppercase; line-height: 1; margin-bottom: 1.5rem;
+  font-family: var(--display); font-weight: 700;
+  font-size: clamp(2.9rem, 7vw, 5.25rem);
+  line-height: .95; margin-bottom: 1.5rem; letter-spacing: .01em;
 }
 
 /* reveal on scroll */
@@ -179,7 +179,7 @@ img { max-width: 100%; display: block; }
   transition: background .2s, padding .2s;
 }
 .show:hover { background: rgba(255,255,255,.02); padding-left: 1rem; }
-.show__date { font-family: var(--display); font-size: 1.6rem; line-height: 1; text-transform: uppercase; }
+.show__date { font-family: var(--display); font-weight: 700; font-size: 1.9rem; line-height: 1; }
 .show__date small { display: block; font-family: var(--body); font-size: .75rem; color: var(--muted); letter-spacing: .15em; margin-top: .3rem; }
 .show__venue { font-weight: 700; font-size: 1.1rem; }
 .show__city { color: var(--muted); font-size: .9rem; }
@@ -201,7 +201,7 @@ img { max-width: 100%; display: block; }
 .member:hover .member__photo { filter: none; border-color: var(--dawn-1); }
 .member__photo { overflow: hidden; }
 .member__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
-.member h3 { font-family: var(--display); font-size: 1.4rem; text-transform: uppercase; font-weight: 400; }
+.member h3 { font-family: var(--display); font-size: 1.75rem; font-weight: 700; line-height: 1.1; }
 .member p { color: var(--muted); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
 
 /* ---------- CONTACT ---------- */
