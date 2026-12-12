@@ -2,13 +2,10 @@
 //  SHOWS — edit this list to update your gig dates.
 //  date: "YYYY-MM-DD". Past dates are hidden automatically.
 //  status: "tickets" | "soldout" | "free"
-//  These are EXAMPLE entries: replace them with your real shows.
 // ============================================================
 const shows = [
-  { date: "2027-01-24", venue: "The Joiners",   city: "Southampton", status: "tickets", link: "#" },
-  { date: "2027-02-14", venue: "The 1865",      city: "Southampton", status: "tickets", link: "#" },
-  { date: "2027-03-06", venue: "The Wedgewood Rooms", city: "Portsmouth", status: "soldout", link: "#" },
-  { date: "2027-04-18", venue: "The Black Heart", city: "London",    status: "tickets", link: "#" },
+  // Example — copy this line, remove the // and fill it in:
+  // { date: "2027-01-24", venue: "The Joiners", city: "Southampton", status: "tickets", link: "https://..." },
 ];
 
 // ---------- render shows ----------
